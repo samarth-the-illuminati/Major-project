@@ -1,0 +1,4 @@
+document_length_group,documents,min_words,median_words,max_words
+medium (<=1500 words),1,1052,1052.0,1052
+long (1500-4000 words),6,1594,2326.0,3895
+very_long (>4000 words),23,4433,9710.0,22841
